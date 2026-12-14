@@ -1,8 +1,8 @@
 # Richard Diaz Rodriguez
 
-**IT Engineer · Private AI · Secure Infrastructure · Automation**
+**CEO, RHODIZ IT LLC · Private AI · Secure Infrastructure · Automation**
 
-I build practical, security-conscious technology through **[RHODIZ IT LLC](https://rhodiz.net)** in Pasadena, Texas. My work focuses on systems that organizations can control: local-first AI, private infrastructure, dependable automation, and software designed to be tested, observed, and maintained.
+I lead **[RHODIZ IT LLC](https://rhodiz.net)** in Pasadena, Texas, building practical, security-conscious technology for organizations. My work focuses on systems that organizations can control: local-first AI, private infrastructure, dependable automation, and software designed to be tested, observed, and maintained.
 
 > Ingeniería de TI, inteligencia artificial privada, infraestructura segura y automatización.
 
@@ -29,6 +29,8 @@ I build practical, security-conscious technology through **[RHODIZ IT LLC](https
 ## RHODIZ IT LLC
 
 RHODIZ IT develops private AI, secure infrastructure, automation, and custom software for real operational needs. Most production work is private by design; this profile represents the engineering standards behind it rather than exposing client or internal systems.
+
+**Open to business contracts, projects, and partnership proposals through RHODIZ IT LLC.**
 
 - Website: [rhodiz.net](https://rhodiz.net)
 - Organization: [github.com/RHODIZ-IT](https://github.com/RHODIZ-IT)
