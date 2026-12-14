@@ -35,6 +35,7 @@ RHODIZ IT develops private AI, secure infrastructure, automation, and custom sof
 - Website: [rhodiz.net](https://rhodiz.net)
 - Organization: [github.com/RHODIZ-IT](https://github.com/RHODIZ-IT)
 - LinkedIn: [Richard Diaz Rodriguez](https://www.linkedin.com/in/richard-diaz-rodriguez-6518262b8/)
+- ORCID: [0009-0000-0238-9687](https://orcid.org/0009-0000-0238-9687)
 - Contact: [info@rhodiz.net](mailto:info@rhodiz.net)
 - Location: Pasadena, TX 77506
 
